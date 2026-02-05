@@ -1,0 +1,17 @@
+# Qt / Creator
+*.user
+*.user.*
+*.autosave
+
+# Build folders
+build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Generated
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
