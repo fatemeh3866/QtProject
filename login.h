@@ -13,7 +13,6 @@ class login : public QDialog
 public:
     explicit login(QWidget *parent = nullptr);
     ~login();
-
 private slots:
     void on_log_clicked();
     void on_cancelButton_clicked();
@@ -22,7 +21,7 @@ private slots:
 private:
     Ui::login *ui;
 
-   // std::vector<User>*user;xv
+   // std::vector<Uer>*user;xv
 };
 
 #endif // LOGIN_H

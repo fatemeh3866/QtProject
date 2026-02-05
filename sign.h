@@ -10,7 +10,6 @@ class sign;
 class sign : public QDialog
 {
     Q_OBJECT
-
 public:
     QString username;
     explicit sign(/*std::vector<User>* users,User& user,*/ QWidget *parent = nullptr);
@@ -19,7 +18,8 @@ public:
    // void name();
       const QSet<QString>& passname();
    // const QSet<QString>& getpn() const{return existingpassname;}
-   // const QSet<QString>& getn() const{return existingname;}
+   // const QSet<Qtring>& getn() const{return existingname;}
+      //hj
     int getpassword();
 private slots:
    // std::vector<User>*user;

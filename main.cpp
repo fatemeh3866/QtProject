@@ -14,11 +14,10 @@ int main(int argc, char *argv[])
     //    s.exec();
     //j
    // login l(&user);
-    //C:\Users\mehregano\Documents\untitled4\main.cpp
+    //C:\Users\mhregano\Documents\untitled4\main.cpp
     //df
     //testccfcd
     //dgfg
     //fgt
-
       return a.exec();
 }

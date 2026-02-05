@@ -2,11 +2,9 @@
 #define FORGOT_H
 
 #include <QDialog>
-
 namespace Ui {
 class Forgot;
 }
-
 class Forgot : public QDialog
 {
     Q_OBJECT

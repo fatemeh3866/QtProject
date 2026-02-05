@@ -4,7 +4,7 @@ user::user(/*std::vector<QString>pass,*/QString p,QString n,QString ph):
 {
 setpassword(p);
 setphone(ph);
-//pass.push_back(p);
+//pass.h_back(p);
 }
 QString user:: getpassword() const{
     return password;

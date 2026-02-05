@@ -23,7 +23,7 @@ sign::sign(QWidget *parent) :
     ui->phoneEdit->setPlaceholderText("Enter your phone number");
     ui->emailEdit->setPlaceholderText("Enter your email");
    // QString password=ui->passEdit->text();
-   // QString name=ui->nameEdit->text();
+   // QString name=uiameEdit->text();
     QRegularExpression emailregex(
                 R"((^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$))"
     );

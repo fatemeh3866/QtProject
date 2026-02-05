@@ -19,7 +19,7 @@ MainWindow::~MainWindow()
     delete ui;
 }
 //User u1("123","arash");
-//User u2("456","omid");
+//User u2("456"mid");
 //User u3("789","donya");
 
 void MainWindow::on_signButton_clicked()
