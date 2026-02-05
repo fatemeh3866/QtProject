@@ -9,6 +9,7 @@ class Forgot : public QDialog
 {
     Q_OBJECT
 
+
 public:
     explicit Forgot(QWidget *parent = nullptr);
     ~Forgot();
