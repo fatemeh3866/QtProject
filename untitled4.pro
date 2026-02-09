@@ -22,7 +22,8 @@ SOURCES += \
     mainwindow.cpp \
     sign.cpp \
     user.cpp \
-    users.cpp
+    users.cpp \
+    welcome.cpp
 
 HEADERS += \
     forgot.h \
@@ -30,13 +31,15 @@ HEADERS += \
     mainwindow.h \
     sign.h \
     user.h \
-    users.h
+    users.h \
+    welcome.h
 
 FORMS += \
     forgot.ui \
     login.ui \
     mainwindow.ui \
-    sign.ui
+    sign.ui \
+    welcome.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
