@@ -3,6 +3,7 @@
 #include"sign.h"
 #include"users.h"
 #include"forgot.h"
+#include"welcome.h"
 #include<vector>
 #include<QCryptographicHash>
 #include<QMessageBox>
@@ -40,6 +41,10 @@ void login::on_log_clicked()
         if(words.contains(passwordHash)&& words.contains(name)){
             f=true;
             QMessageBox::information(this,"login is successful","success");
+             user u(password,name);
+             QString n=u.name;
+            Welcome dialog(this);
+            dialog.exec();
             this->accept();
         }}
     if(f==false){

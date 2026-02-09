@@ -116,7 +116,7 @@ void sign::on_sign_2_clicked(){
                 break;
            }
         }
-   // user u(password,username);
+    //user u(password,username,phone);
    // suser.push_back(u);
         if(f==false){
     QFile file("userss.txt");
@@ -125,7 +125,7 @@ void sign::on_sign_2_clicked(){
         stream<<name<<","<<passwordHash<<","<<phone<<" \n";
         file.close();
         QMessageBox::information(this,"sign is successful","success");
-       user u(password,username,phone);
+     //  user u(password,username,phone);
         this->accept();
     }}
 }

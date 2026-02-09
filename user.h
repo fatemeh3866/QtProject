@@ -8,7 +8,7 @@ public:
     QString name;
     QString getpassword() const;
     void setpassword(QString p);
-    user(/*std::vector<QString>pass,*/QString p,QString n,QString ph);
+    user(/*std::vector<QString>pass,*/QString p,QString n);
     void setphone(QString ph);
 private:
     QString phone;

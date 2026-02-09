@@ -1,9 +1,8 @@
 #include "user.h"
-user::user(/*std::vector<QString>pass,*/QString p,QString n,QString ph):
+user::user(/*std::vector<QString>pass,*/QString p,QString n):
     name(n)
 {
 setpassword(p);
-setphone(ph);
 //pass.h_back(p);
 }
 QString user:: getpassword() const{

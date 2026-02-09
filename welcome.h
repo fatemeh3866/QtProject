@@ -15,6 +15,11 @@ public:
     explicit Welcome(QWidget *parent = nullptr);
     ~Welcome();
 
+private slots:
+    void on_editB_clicked();
+
+    void on_pushButton_4_clicked();
+
 private:
     Ui::Welcome *ui;
 };
