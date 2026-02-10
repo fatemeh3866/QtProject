@@ -6,6 +6,10 @@
 # Build folders
 build-*/
 
+build/
+.qtcreator/
+*.pro.user
+
 # CMake
 CMakeFiles/
 CMakeCache.txt
