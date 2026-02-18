@@ -1,0 +1,4 @@
+#ifndef JSON_LINE_CODEC_H
+#define JSON_LINE_CODEC_H
+
+#endif // JSON_LINE_CODEC_H

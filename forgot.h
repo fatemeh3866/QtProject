@@ -24,4 +24,4 @@ private:
     Ui::Forgot *ui;
 };
 
-#endif // FORGOT_H
+#endif
