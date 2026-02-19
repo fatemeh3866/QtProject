@@ -11,7 +11,6 @@ public:
     explicit JsonLineSocket(QTcpSocket* socket, QObject* parent = nullptr);
 
     QTcpSocket* socket() const;
-
     void send(const QJsonObject& obj);
 
 signals:
@@ -22,7 +21,7 @@ signals:
 private slots:
     void onReadyRead();
     void onDisconnected();
-    void onError(QAbstractSocket::SocketError);
+    void onSocketError(QAbstractSocket::SocketError);
 
 private:
     QTcpSocket* m_socket = nullptr;
